@@ -2,8 +2,6 @@
 
 Aplicação desktop em C++ e Qt 6 para conexão a um Broker MQTT, assinatura de tópico IoT em formato JSON e plotagem em tempo real das **20 amostras mais recentes** de **temperatura (°C)** e **luminosidade (%)** em dois gráficos distintos com `Qt6::Charts`.
 
-> **Atenção antes da entrega no SIGAA:** preencha os nomes dos integrantes nos comentários no topo de `main.cpp` e `mainwindow.cpp`.
-
 ## Estrutura do Projeto
 
 - `CMakeLists.txt`: configuração CMake para Qt 6 (`Core`, `Widgets`, `Charts`) e Eclipse Paho MQTT C/C++ compilados estaticamente.
